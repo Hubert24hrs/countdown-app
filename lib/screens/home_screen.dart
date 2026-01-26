@@ -366,6 +366,7 @@ class ProUpgradeSheet extends ConsumerWidget {
                    final iapService = ref.read(iapServiceProvider);
                    if (iapService.isAvailable) {
                      await iapService.restorePurchases();
+                     if (!context.mounted) return;
                      Navigator.of(context).pop();
                      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Restoring purchases...')));
                    } else {
