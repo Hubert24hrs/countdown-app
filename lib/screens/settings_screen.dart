@@ -122,7 +122,7 @@ class SettingsScreen extends ConsumerWidget {
                   NotificationService().requestPermissions();
                 }
               },
-              activeColor: AppColors.primaryPurple,
+              activeThumbColor: AppColors.primaryPurple,
             ),
           ),
           const SizedBox(height: 28),

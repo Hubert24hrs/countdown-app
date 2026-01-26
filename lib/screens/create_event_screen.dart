@@ -436,7 +436,7 @@ class _CreateEventScreenState extends ConsumerState<CreateEventScreen> {
                         _isYearlyRepeat = value;
                       });
                     },
-                    activeColor: AppColors.primaryPurple,
+                    activeThumbColor: AppColors.primaryPurple,
                   ),
                 ],
               ),
